@@ -9,19 +9,19 @@ Every role comes straight from company career pages, and the list is checked eve
 Missing a company? [Request it](https://instantjobsalert.com/companies?utm_source=github&utm_campaign=new-grad-2027-india). This list is generated automatically, so pull requests that add or edit roles can't be merged.
 
 <!-- JOBS:START -->
-Last updated: 28 Nov 2026, 16:08 IST
+Last updated: 29 Nov 2026, 00:22 IST
 
 | Company | Role | Location | Found | Apply |
 | --- | --- | --- | --- | --- |
-| [GE HealthCare](https://instantjobsalert.com/companies/ge-healthcare) | Graduate Engineer Trainee | Bengaluru | 22h ago | [Apply](https://instantjobsalert.com/go/353325?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Meesho](https://instantjobsalert.com/companies/meesho) | Software Engineer I - Backend (Kirana Club) | Bangalore, Karnataka | 22h ago | [Apply](https://instantjobsalert.com/go/353240?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Philips](https://instantjobsalert.com/companies/philips) | Apprentice Trainee (Software Developer Level 1) | Bangalore | 22h ago | 🔒 Closed |
-| [Capgemini](https://instantjobsalert.com/companies/capgemini) | Data Science Engineer | Bangalore, Gurgaon, Mumbai (ex Bombay), India | 23h ago | [Apply](https://instantjobsalert.com/go/352987?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [CloudSEK](https://instantjobsalert.com/companies/cloudsek) | Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | 23h ago | [Apply](https://instantjobsalert.com/go/352923?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Akamai](https://instantjobsalert.com/companies/akamai) | Software Engineer | India (remote) | 23h ago | [Apply](https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Honeywell](https://instantjobsalert.com/companies/honeywell) | Intern Bachelors Embedded Eng | Bengaluru, Karnataka, India | 23h ago | [Apply](https://instantjobsalert.com/go/352632?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [GE HealthCare](https://instantjobsalert.com/companies/ge-healthcare) | Graduate Engineer Trainee | Bengaluru | 1d ago | [Apply](https://instantjobsalert.com/go/353325?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Meesho](https://instantjobsalert.com/companies/meesho) | Software Engineer I - Backend (Kirana Club) | Bangalore, Karnataka | 1d ago | [Apply](https://instantjobsalert.com/go/353240?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Philips](https://instantjobsalert.com/companies/philips) | Apprentice Trainee (Software Developer Level 1) | Bangalore | 1d ago | 🔒 Closed |
+| [Capgemini](https://instantjobsalert.com/companies/capgemini) | Data Science Engineer | Bangalore, Gurgaon, Mumbai (ex Bombay), India | 1d ago | [Apply](https://instantjobsalert.com/go/352987?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [CloudSEK](https://instantjobsalert.com/companies/cloudsek) | Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | 1d ago | [Apply](https://instantjobsalert.com/go/352923?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Akamai](https://instantjobsalert.com/companies/akamai) | Software Engineer | India (remote) | 1d ago | [Apply](https://instantjobsalert.com/go/352883?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Honeywell](https://instantjobsalert.com/companies/honeywell) | Intern Bachelors Embedded Eng | Bengaluru, Karnataka, India | 1d ago | [Apply](https://instantjobsalert.com/go/352632?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [CloudSEK](https://instantjobsalert.com/companies/cloudsek) | SDE Intern - Frontend | Bengaluru, Karnataka, India | 1d ago | [Apply](https://instantjobsalert.com/go/352308?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Airbus](https://instantjobsalert.com/companies/airbus) | Cyber Security Data Intern | Bangalore Area | 1d ago | [Apply](https://instantjobsalert.com/go/331294?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Airbus](https://instantjobsalert.com/companies/airbus) | Cyber Security Data Intern | Bangalore Area | 2d ago | [Apply](https://instantjobsalert.com/go/331294?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [UST](https://instantjobsalert.com/companies/ust) | ML Engineer I | Hyderabad | 2d ago | [Apply](https://instantjobsalert.com/go/330915?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [FamPay](https://instantjobsalert.com/companies/fampay) | Backend Engineering Intern | Bengaluru | 2d ago | [Apply](https://instantjobsalert.com/go/330662?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [Rubrik](https://instantjobsalert.com/companies/rubrik) | Software Engineer (UI) - Winter Intern | Bangalore | 2d ago | [Apply](https://instantjobsalert.com/go/330660?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
@@ -37,12 +37,12 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [UST](https://instantjobsalert.com/companies/ust) | AI Reliability Engineer (SRE/DevOps) --ML Engineer I | Trivandrum, Pune | 2d ago | [Apply](https://instantjobsalert.com/go/329304?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [Birlasoft](https://instantjobsalert.com/companies/birlasoft) | Gen AI-Associate Data Scientist | INDIA-COIMBATORE-BIRLASOFT OFFICE, India | 2d ago | [Apply](https://instantjobsalert.com/go/328845?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [Analog Devices](https://instantjobsalert.com/companies/analog-devices) | Analog Design Intern | India, Bangalore, Nova | 2d ago | 🔒 Closed |
-| [Hevo Data](https://instantjobsalert.com/companies/hevo-data) | Associate SDE- Pune | Pune, Maharashtra | 2d ago | [Apply](https://instantjobsalert.com/go/323689?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Genpact](https://instantjobsalert.com/companies/genpact) | Tech Associate, Application Development 5A | 1401-GIPL: Prestige Technology Park IV, Bangalore | 2d ago | [Apply](https://instantjobsalert.com/go/323414?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Hevo Data](https://instantjobsalert.com/companies/hevo-data) | Associate SDE- Pune | Pune, Maharashtra | 3d ago | [Apply](https://instantjobsalert.com/go/323689?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
+| [Genpact](https://instantjobsalert.com/companies/genpact) | Tech Associate, Application Development 5A | 1401-GIPL: Prestige Technology Park IV, Bangalore | 3d ago | [Apply](https://instantjobsalert.com/go/323414?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [Philips](https://instantjobsalert.com/companies/philips) | Engineering Intern – Software Engineering | Bangalore | 3d ago | 🔒 Closed |
 | [Wabtec](https://instantjobsalert.com/companies/wabtec) | Software Development Trainee | Bengaluru, KA, in | 3d ago | 🔒 Closed |
 | [Mosaic Wellness](https://instantjobsalert.com/companies/mosaic-wellness) | Consumer Testing and Insights Intern New Product Development - BeBodywise | Thane, MH, India | 3d ago | [Apply](https://instantjobsalert.com/go/321185?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Nvidia](https://instantjobsalert.com/companies/nvidia) | System Software Engineering Intern - Spring 2027 | India, Bengaluru | 3d ago | 🔒 Closed |
+| [Nvidia](https://instantjobsalert.com/companies/nvidia) | System Software Engineering Intern - Spring 2027 | India, Bengaluru | 4d ago | 🔒 Closed |
 | [Salesforce](https://instantjobsalert.com/companies/salesforce) | Systems Engineering Associate | India - Hyderabad | 4d ago | 🔒 Closed |
 | [CloudSEK](https://instantjobsalert.com/companies/cloudsek) | Threat Researcher - 1 | Bengaluru, Karnataka, India | 4d ago | [Apply](https://instantjobsalert.com/go/184042?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [Wabtec](https://instantjobsalert.com/companies/wabtec) | Assistant Engineer - Application Engineering | Bengaluru, KA, in | 5d ago | [Apply](https://instantjobsalert.com/go/127662?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
@@ -59,8 +59,6 @@ Last updated: 28 Nov 2026, 16:08 IST
 | [FamPay](https://instantjobsalert.com/companies/fampay) | Security Engineer Intern | Bengaluru | 6d ago | [Apply](https://instantjobsalert.com/go/32458?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [ConnectWise](https://instantjobsalert.com/companies/connectwise) | Software Test Engineer I | Mumbai, IND | 6d ago | [Apply](https://instantjobsalert.com/go/23503?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
 | [CloudSEK](https://instantjobsalert.com/companies/cloudsek) | Security Consultant Intern | Bengaluru, Karnataka, India | 6d ago | [Apply](https://instantjobsalert.com/go/22047?c=github&utm_source=github&utm_campaign=new-grad-2027-india) |
-| [Stripe](https://instantjobsalert.com/companies/stripe) | Software Engineer, New Grad | Bangalore | 6d ago | 🔒 Closed |
-| [Stripe](https://instantjobsalert.com/companies/stripe) | Software Engineer, Intern | Bengaluru | 6d ago | 🔒 Closed |
 
 Roles that leave this table are kept in the [archive](archive/).
 <!-- JOBS:END -->
